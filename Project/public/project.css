@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(240, 218, 218);
+    
+}
+.card-img-top {
+    height: 250px;
+}
+
+.carousel-item {
+    height: 95vh;
+    background-color: black;
+}
+
+img {
+    height: 100%;
+    object-fit: contain;
+}

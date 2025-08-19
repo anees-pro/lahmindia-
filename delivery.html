@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>payment form </title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <form action="\" method="post">
+        <h1>address for delivery</h1>
+        <h2>contact information</h2>
+        <p>NAME: *<input type="text"required name="name" ></p>
+        <p>phone number *<input type="text"required number="number" ></p>
+        <fieldset>
+        <p>
+            <legend>quantity</legend>
+            1kg <input type="radio" name="quantity" id="1kg"required><br>2kg <input type="radio" name="quantity" id="2kg">
+        </p>
+    </fieldset>
+    <h1>Address:</h1>
+    <p>flat/house number <input  type="flat" id="flat"  rows="8" placeholder="a-123 first floor"> </p>
+    <p>area/locality <input  type="area" id="area"  rows="8" > </p>
+    full address 
+    <textarea name="address" id="address" cols="30" rows="10"></textarea>  
+    <p>Email: <input type="email" id="email pl" placeholder="john@gmail.com"></p>
+    <p>pincode: <input type="number" name="pincode" id="pincode" placeholder="1233445"></p>
+    
+    
+    
+   
+    <input type="submit" value="book the delivery">
+    </form>
+    <p>cash on delivery only</p>
+</body>
+</html>
